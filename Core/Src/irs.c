@@ -4,7 +4,7 @@
 
 #include "main.h"
 #include "irs.h"
-#include "delay.h'"
+#include "delay.h"
 
 // This is the buffer that will get filled up with all the measurements
 uint16_t adc_buf[NUM_SAMPLES];
@@ -20,7 +20,7 @@ uint8_t complete = 0;
  */
 uint16_t readIR(IR ir)
 {
-
+ return 0; //////delete
 }
 
 /*
@@ -29,22 +29,25 @@ uint16_t readIR(IR ir)
  */
 uint16_t readLeftIR(void)
 {
-
+	 return 0; //////delete
 }
 
 uint16_t readFrontLeftIR(void)
 {
+	 return 0; //////delete
 
 }
 
 uint16_t readFrontRightIR(void)
 {
+	 return 0; //////delete
 
 }
 
 
 uint16_t readRightIR(void)
 {
+	 return 0; //////delete
 
 }
 

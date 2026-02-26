@@ -25,6 +25,7 @@
 #include "motors.h"
 #include "controller.h"
 #include "pid.h"
+#include "delay.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -94,7 +95,7 @@ int main(void)
   HAL_Init();
 
   /* USER CODE BEGIN Init */
-
+  Delay_Init();
   /* USER CODE END Init */
 
   /* Configure the system clock */
@@ -120,14 +121,14 @@ int main(void)
     HAL_TIM_PWM_Start(&htim4, TIM_CHANNEL_3);
     HAL_TIM_PWM_Start(&htim4, TIM_CHANNEL_4);
 
-//    setMotorRPWM(0.8);
-//    setMotorLPWM(-0.8);
 
 
 //    while ( timerMain <= 10000){
 //    	timerMain = getPidCount();
 //    };
-//    HAL_Delay(100);
+    setMotorLPWM(0.8);
+    HAL_Delay(1000);
+    setMotorRPWM(0.8);
 //    //HAL_GetTick();
 //   turn(1);
 //
