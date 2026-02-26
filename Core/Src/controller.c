@@ -37,6 +37,8 @@ void move(int8_t n) {
 /*
  * We recommend you implement this function so that turn(1) turns your rat 90 degrees in your positive rotation
  * direction and turn(-1) turns the other way.
+ *
+ * -> our positvie roationa is counter clockwise
  */
 void turn(int8_t n) {
 	/*

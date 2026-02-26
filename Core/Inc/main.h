@@ -55,7 +55,7 @@ void HAL_TIM_MspPostInit(TIM_HandleTypeDef *htim);
 void Error_Handler(void);
 
 /* USER CODE BEGIN EFP */
-
+	ADC_HandleTypeDef* Get_HADC1_Ptr(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
@@ -72,6 +72,22 @@ void Error_Handler(void);
 #define USART_RX_GPIO_Port GPIOA
 #define Button_Pin GPIO_PIN_5
 #define Button_GPIO_Port GPIOA
+#define FrontLeftReciever_Pin GPIO_PIN_6
+#define FrontLeftReciever_GPIO_Port GPIOA
+#define FrontLeftEmitter_Pin GPIO_PIN_7
+#define FrontLeftEmitter_GPIO_Port GPIOA
+#define RightReciever_Pin GPIO_PIN_4
+#define RightReciever_GPIO_Port GPIOC
+#define LeftReciever_Pin GPIO_PIN_5
+#define LeftReciever_GPIO_Port GPIOC
+#define FrontRightReciever_Pin GPIO_PIN_1
+#define FrontRightReciever_GPIO_Port GPIOB
+#define FrontRightEmitter_Pin GPIO_PIN_2
+#define FrontRightEmitter_GPIO_Port GPIOB
+#define RightEmitter_Pin GPIO_PIN_13
+#define RightEmitter_GPIO_Port GPIOB
+#define LeftEmitter_Pin GPIO_PIN_9
+#define LeftEmitter_GPIO_Port GPIOC
 #define LeftEncoderCh1_Pin GPIO_PIN_8
 #define LeftEncoderCh1_GPIO_Port GPIOA
 #define LeftEncoderCh2_Pin GPIO_PIN_9

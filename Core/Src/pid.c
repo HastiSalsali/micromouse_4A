@@ -25,7 +25,7 @@
 
 	int errorCounter = 0;
 	const int MAX_ERROR_W = 20;
-	const int MAX_ERROR_X = 20;
+	const int MAX_ERROR_X = 45; //one cm
 
 	float angleCorrection = 0;
 	float distanceCorrection = 0;
@@ -83,7 +83,6 @@ void updatePID() {
 		oldAngleError = angleError;
 
 		distanceError = goalDistance - ( (right_enc + left_enc) / 2 );
-		//distanceError = 40;
 		distanceCorrection = kPx * distanceError + kDx * (distanceError - oldDistanceError);
 		oldDistanceError = distanceError;
 

@@ -1,6 +1,6 @@
 ../Core/Src/pid.c:40:6:resetPID	8	static
 ../Core/Src/pid.c:60:6:updatePID	8	static
-../Core/Src/pid.c:113:6:setPIDGoalD	16	static
-../Core/Src/pid.c:122:6:setPIDGoalA	16	static
-../Core/Src/pid.c:130:8:PIDdone	4	static
-../Core/Src/pid.c:144:5:getPidCount	4	static
+../Core/Src/pid.c:112:6:setPIDGoalD	16	static
+../Core/Src/pid.c:121:6:setPIDGoalA	16	static
+../Core/Src/pid.c:129:8:PIDdone	4	static
+../Core/Src/pid.c:143:5:getPidCount	4	static
